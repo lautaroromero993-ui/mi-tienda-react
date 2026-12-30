@@ -1,0 +1,117 @@
+.producto-detalle {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 16px 48px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+/* Enlace para volver al catálogo */
+.producto-detalle > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.producto-detalle > a:hover {
+  background-color: #f9fafb;
+  border-color: #d1d5db;
+  color: #111827;
+}
+
+/* Contenedor principal de la ficha */
+.producto-detalle__grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(300px, 1.2fr);
+  gap: 32px;
+  align-items: start;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Imagen del producto */
+.producto-detalle__img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  padding: 16px;
+  background-color: #f9fafb;
+  border: 1px solid #f3f4f6;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* Columna de información */
+.producto-detalle__info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.producto-detalle__categoria {
+  align-self: flex-start;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #4f46e5;
+  background-color: #eef2ff;
+  border-radius: 999px;
+}
+
+.producto-detalle__info h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  line-height: 1.2;
+  color: #111827;
+}
+
+.producto-detalle__precio {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.producto-detalle__stock {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #065f46;
+}
+
+.producto-detalle__descripcion {
+  margin: 4px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #4b5563;
+}
+
+/* Responsive para tablet y móvil */
+@media (max-width: 768px) {
+  .producto-detalle__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 18px;
+  }
+
+  .producto-detalle__img {
+    max-height: 300px;
+  }
+}
